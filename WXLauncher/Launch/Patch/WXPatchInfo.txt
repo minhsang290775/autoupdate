@@ -1,0 +1,714 @@
+[Version]
+Latest=0.33.0893
+Launch=1.0.0.35
+NewLaunch=1.0.0.85
+
+[Patch_0]
+VersionFrom=0.9.1401
+VersionTo=0.9.1411
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1401-0.9.1411.zip
+
+[Patch_1]
+VersionFrom=0.9.1411
+VersionTo=0.9.1412
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1411-0.9.1412.zip
+
+[Patch_2]
+VersionFrom=0.9.1412
+VersionTo=0.9.1501
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1412-0.9.1501.zip
+
+[Patch_3]
+VersionFrom=0.9.1501
+VersionTo=0.9.1502
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1501-0.9.1502.zip
+
+[Patch_4]
+VersionFrom=0.9.1502
+VersionTo=0.9.1701
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1502-0.9.1701.zip
+
+[Patch_5]
+VersionFrom=0.9.1701
+VersionTo=0.9.1702
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1701-0.9.1702.zip
+
+[Patch_6]
+VersionFrom=0.9.1702
+VersionTo=0.9.1710
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1702-0.9.1710.zip
+
+[Patch_7]
+VersionFrom=0.9.1710
+VersionTo=0.9.1711
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1710-0.9.1711.zip
+
+[Patch_8]
+VersionFrom=0.9.1711
+VersionTo=0.9.1803
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1711-0.9.1803.zip
+
+[Patch_9]
+VersionFrom=0.9.1803
+VersionTo=0.9.1804
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1803-0.9.1804.zip
+
+[Patch_10]
+VersionFrom=0.9.1804
+VersionTo=0.9.1903
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1804-0.9.1903.zip
+
+[Patch_11]
+VersionFrom=0.9.1903
+VersionTo=0.9.2001
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.1903-0.9.2001.zip
+
+[Patch_12]
+VersionFrom=0.9.2001
+VersionTo=0.9.2100
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.2001-0.9.2100.zip
+
+[Patch_13]
+VersionFrom=0.9.2100
+VersionTo=0.9.2200
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.2100-0.9.2200.zip
+
+[Patch_14]
+VersionFrom=0.9.2200
+VersionTo=0.10.0000
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.9.2200-0.10.0000.zip
+
+[Patch_15]
+VersionFrom=0.10.0000
+VersionTo=0.10.0001
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0000-0.10.0001.zip
+
+[Patch_16]
+VersionFrom=0.10.0001
+VersionTo=0.10.0200
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0001-0.10.0200.zip
+
+[Patch_17]
+VersionFrom=0.10.0200
+VersionTo=0.10.0201
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0200-0.10.0201.zip
+
+[Patch_18]
+VersionFrom=0.10.0201
+VersionTo=0.10.0202
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0201-0.10.0202.zip
+
+[Patch_19]
+VersionFrom=0.10.0202
+VersionTo=0.10.0203
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0202-0.10.0203.zip
+
+[Patch_20]
+VersionFrom=0.10.0203
+VersionTo=0.10.0204
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0203-0.10.0204.zip
+
+[Patch_21]
+VersionFrom=0.10.0204
+VersionTo=0.10.0206
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0204-0.10.0206.zip
+
+[Patch_22]
+VersionFrom=0.10.0206
+VersionTo=0.11.0200
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.10.0206-0.11.0200.zip
+
+[Patch_23]
+VersionFrom=0.11.0200
+VersionTo=0.11.0201
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.11.0200-0.11.0201.zip
+
+[Patch_24]
+VersionFrom=0.11.0201
+VersionTo=0.11.0202
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.11.0201-0.11.0202.zip
+
+[Patch_25]
+VersionFrom=0.11.0202
+VersionTo=0.12.0001
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.11.0202-0.12.0001.zip
+
+[Patch_26]
+VersionFrom=0.12.0001
+VersionTo=0.12.0002
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.12.0001-0.12.0002.zip
+
+[Patch_27]
+VersionFrom=0.12.0002
+VersionTo=0.13.0002
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.12.0002-0.13.0002.zip
+
+[Patch_28]
+VersionFrom=0.13.0002
+VersionTo=0.13.0003
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0002-0.13.0003.zip
+
+[Patch_29]
+VersionFrom=0.13.0003
+VersionTo=0.13.0005
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0003-0.13.0005.zip
+
+[Patch_30]
+VersionFrom=0.13.0005
+VersionTo=0.13.0011
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0005-0.13.0011.zip
+
+[Patch_31]
+VersionFrom=0.13.0011
+VersionTo=0.13.0015
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0011-0.13.0015.zip
+
+[Patch_32]
+VersionFrom=0.13.0015
+VersionTo=0.13.0019
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0015-0.13.0019.zip
+
+[Patch_33]
+VersionFrom=0.13.0019
+VersionTo=0.13.0100
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0019-0.13.0100.zip
+
+[Patch_34]
+VersionFrom=0.13.0100
+VersionTo=0.13.0300
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0100-0.13.0300.zip
+
+[Patch_35]
+VersionFrom=0.13.0300
+VersionTo=0.13.0400
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0300-0.13.0400.zip
+
+[Patch_36]
+VersionFrom=0.13.0400
+VersionTo=0.13.0402
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0400-0.13.0402.zip
+
+[Patch_37]
+VersionFrom=0.13.0402
+VersionTo=0.13.0500
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0402-0.13.0500.zip
+
+[Patch_38]
+VersionFrom=0.13.0500
+VersionTo=0.16.0108
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.13.0500-0.16.0108.zip
+
+[Patch_39]
+VersionFrom=0.16.0108
+VersionTo=0.16.0109
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.16.0108-0.16.0109.zip
+
+[Patch_40]
+VersionFrom=0.16.0109
+VersionTo=0.17.0506
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.16.0109-0.17.0506.zip
+
+[Patch_41]
+VersionFrom=0.17.0506
+VersionTo=0.17.0508
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.17.0506-0.17.0508.zip
+
+[Patch_42]
+VersionFrom=0.17.0508
+VersionTo=0.17.0510
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.17.0508-0.17.0510.zip
+
+[Patch_43]
+VersionFrom=0.17.0510
+VersionTo=0.17.0511
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.17.0510-0.17.0511.zip
+
+[Patch_44]
+VersionFrom=0.17.0511
+VersionTo=0.18.0214
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.17.0511-0.18.0214.zip
+
+[Patch_45]
+VersionFrom=0.18.0214
+VersionTo=0.18.0216
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.18.0214-0.18.0216.zip
+
+[Patch_46]
+VersionFrom=0.18.0216
+VersionTo=0.19.0137
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.18.0216-0.19.0137.zip
+
+[Patch_47]
+VersionFrom=0.19.0137
+VersionTo=0.19.0144
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0137-0.19.0144.zip
+
+[Patch_48]
+VersionFrom=0.19.0144
+VersionTo=0.19.0203
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0144-0.19.0203.zip
+
+[Patch_49]
+VersionFrom=0.19.0203
+VersionTo=0.19.0300
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0203-0.19.0300.zip
+
+[Patch_50]
+VersionFrom=0.19.0300
+VersionTo=0.19.0315
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0300-0.19.0315.zip
+
+[Patch_51]
+VersionFrom=0.19.0315
+VersionTo=0.19.0502
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0315-0.19.0502.zip
+
+[Patch_52]
+VersionFrom=0.19.0502
+VersionTo=0.19.0602
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0502-0.19.0602.zip
+
+[Patch_53]
+VersionFrom=0.19.0602
+VersionTo=0.19.0605
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0602-0.19.0605.zip
+
+[Patch_54]
+VersionFrom=0.19.0605
+VersionTo=0.19.0700
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0605-0.19.0700.zip
+
+[Patch_55]
+VersionFrom=0.19.0700
+VersionTo=0.20.0604
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.19.0700-0.20.0604.zip
+
+[Patch_56]
+VersionFrom=0.20.0604
+VersionTo=0.20.0610
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.20.0604-0.20.0610.zip
+
+[Patch_57]
+VersionFrom=0.20.0610
+VersionTo=0.20.0615
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.20.0610-0.20.0615.zip
+
+[Patch_58]
+VersionFrom=0.20.0615
+VersionTo=0.20.0620
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.20.0615-0.20.0620.zip
+
+[Patch_59]
+VersionFrom=0.20.0620
+VersionTo=0.20.0623
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.20.0620-0.20.0623.zip
+
+[Patch_60]
+VersionFrom=0.20.0623
+VersionTo=0.21.0615
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.20.0623-0.21.0615.zip
+
+[Patch_61]
+VersionFrom=0.21.0615
+VersionTo=0.21.0620
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0615-0.21.0620.zip
+
+[Patch_62]
+VersionFrom=0.21.0620
+VersionTo=0.21.0711
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0620-0.21.0711.zip
+
+[Patch_63]
+VersionFrom=0.21.0711
+VersionTo=0.21.0712
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0711-0.21.0712.zip
+
+[Patch_64]
+VersionFrom=0.21.0712
+VersionTo=0.21.0713
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0712-0.21.0713.zip
+
+[Patch_65]
+VersionFrom=0.21.0713
+VersionTo=0.21.0717
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0713-0.21.0717.zip
+
+[Patch_66]
+VersionFrom=0.21.0717
+VersionTo=0.21.0720
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0717-0.21.0720.zip
+
+[Patch_67]
+VersionFrom=0.21.0720
+VersionTo=0.21.0723
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0720-0.21.0723.zip
+
+[Patch_68]
+VersionFrom=0.21.0723
+VersionTo=0.22.0318
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.21.0723-0.22.0318.zip
+
+[Patch_69]
+VersionFrom=0.22.0318
+VersionTo=0.22.0320
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.22.0318-0.22.0320.zip
+
+[Patch_70]
+VersionFrom=0.22.0320
+VersionTo=0.22.0323
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.22.0320-0.22.0323.zip
+
+[Patch_71]
+VersionFrom=0.22.0323
+VersionTo=0.22.0324
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.22.0323-0.22.0324.zip
+
+[Patch_72]
+VersionFrom=0.22.0324
+VersionTo=0.23.0170
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.22.0324-0.23.0170.zip
+
+[Patch_73]
+VersionFrom=0.23.0170
+VersionTo=0.23.0181
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.23.0170-0.23.0181.zip
+
+[Patch_74]
+VersionFrom=0.23.0181
+VersionTo=0.23.0185
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.23.0181-0.23.0185.zip
+
+[Patch_75]
+VersionFrom=0.23.0185
+VersionTo=0.24.0181
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.23.0185-0.24.0181.zip
+
+[Patch_76]
+VersionFrom=0.24.0181
+VersionTo=0.24.0187
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.24.0181-0.24.0187.zip
+
+[Patch_77]
+VersionFrom=0.24.0187
+VersionTo=0.24.0188
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.24.0187-0.24.0188.zip
+
+[Patch_78]
+VersionFrom=0.24.0188
+VersionTo=0.25.0290
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.24.0188-0.25.0290.zip
+
+[Patch_79]
+VersionFrom=0.25.0290
+VersionTo=0.25.0295
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.25.0290-0.25.0295.zip
+
+[Patch_80]
+VersionFrom=0.25.0295
+VersionTo=0.26.0195
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.25.0295-0.26.0195.zip
+
+[Patch_81]
+VersionFrom=0.26.0195
+VersionTo=0.26.0197
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0195-0.26.0197.zip
+
+[Patch_82]
+VersionFrom=0.26.0197
+VersionTo=0.26.0199
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0197-0.26.0199.zip
+
+[Patch_83]
+VersionFrom=0.26.0199
+VersionTo=0.26.0300
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0199-0.26.0300.zip
+
+[Patch_84]
+VersionFrom=0.26.0300
+VersionTo=0.26.0311
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0300-0.26.0311.zip
+
+[Patch_85]
+VersionFrom=0.26.0311
+VersionTo=0.26.0320
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0311-0.26.0320.zip
+
+[Patch_86]
+VersionFrom=0.26.0320
+VersionTo=0.26.0330
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0320-0.26.0330.zip
+
+[Patch_87]
+VersionFrom=0.26.0330
+VersionTo=0.26.0351
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0330-0.26.0351.zip
+
+[Patch_88]
+VersionFrom=0.26.0351
+VersionTo=0.26.0360
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0351-0.26.0360.zip
+
+[Patch_89]
+VersionFrom=0.26.0360
+VersionTo=0.28.0621
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.26.0360-0.28.0621.zip
+
+[Patch_90]
+VersionFrom=0.28.0621
+VersionTo=0.28.0660
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.28.0621-0.28.0660.zip
+
+[Patch_91]
+VersionFrom=0.28.0660
+VersionTo=0.28.0662
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.28.0660-0.28.0662.zip
+
+[Patch_92]
+VersionFrom=0.28.0662
+VersionTo=0.29.0212
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.28.0662-0.29.0212.zip
+
+[Patch_93]
+VersionFrom=0.29.0212
+VersionTo=0.29.0213
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0212-0.29.0213.zip
+
+[Patch_94]
+VersionFrom=0.29.0213
+VersionTo=0.29.0262
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0213-0.29.0262.zip
+
+[Patch_95]
+VersionFrom=0.29.0262
+VersionTo=0.29.0283
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0262-0.29.0283.zip
+
+[Patch_96]
+VersionFrom=0.29.0283
+VersionTo=0.29.0286
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0283-0.29.0286.zip
+
+[Patch_97]
+VersionFrom=0.29.0286
+VersionTo=0.29.0353
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0286-0.29.0353.zip
+
+[Patch_98]
+VersionFrom=0.29.0353
+VersionTo=0.29.0382
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0353-0.29.0382.zip
+
+[Patch_99]
+VersionFrom=0.29.0382
+VersionTo=0.29.0388
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0382-0.29.0388.zip
+
+[Patch_100]
+VersionFrom=0.29.0388
+VersionTo=0.29.0521
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0388-0.29.0521.zip
+
+[Patch_101]
+VersionFrom=0.29.0521
+VersionTo=0.29.0522
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0521-0.29.0522.zip
+
+[Patch_102]
+VersionFrom=0.29.0522
+VersionTo=0.29.0536
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0522-0.29.0536.zip
+
+[Patch_103]
+VersionFrom=0.29.0536
+VersionTo=0.29.0611
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0536-0.29.0611.zip
+
+[Patch_104]
+VersionFrom=0.29.0611
+VersionTo=0.30.0331
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.29.0611-0.30.0331.zip
+
+[Patch_105]
+VersionFrom=0.30.0331
+VersionTo=0.30.0382
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0331-0.30.0382.zip
+
+[Patch_106]
+VersionFrom=0.30.0382
+VersionTo=0.30.0520
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0382-0.30.0520.zip
+
+[Patch_107]
+VersionFrom=0.30.0520
+VersionTo=0.30.0530
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0520-0.30.0530.zip
+
+[Patch_108]
+VersionFrom=0.30.0530
+VersionTo=0.30.0531
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0530-0.30.0531.zip
+
+[Patch_109]
+VersionFrom=0.30.0531
+VersionTo=0.30.0550
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0531-0.30.0550.zip
+
+[Patch_110]
+VersionFrom=0.30.0550
+VersionTo=0.30.0570
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0550-0.30.0570.zip
+
+[Patch_111]
+VersionFrom=0.30.0570
+VersionTo=0.30.0580
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0570-0.30.0580.zip
+
+[Patch_112]
+VersionFrom=0.30.0580
+VersionTo=0.31.0510
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.30.0580-0.31.0510.zip
+
+[Patch_113]
+VersionFrom=0.31.0361
+VersionTo=0.31.0510
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.31.0361-0.31.0510.zip
+
+[Patch_114]
+VersionFrom=0.31.0510
+VersionTo=0.31.0521
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.31.0510-0.31.0521.zip
+
+[Patch_115]
+VersionFrom=0.31.0521
+VersionTo=0.31.0523
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.31.0521-0.31.0523.zip
+
+[Patch_116]
+VersionFrom=0.31.0523
+VersionTo=0.31.0610
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.31.0523-0.31.0610.zip
+
+[Patch_117]
+VersionFrom=0.31.0610
+VersionTo=0.32.0300
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.31.0610-0.32.0300.zip
+
+[Patch_118]
+VersionFrom=0.32.0300
+VersionTo=0.32.0350
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0300-0.32.0350.zip
+
+[Patch_119]
+VersionFrom=0.32.0350
+VersionTo=0.32.0385
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0350-0.32.0385.zip
+
+[Patch_120]
+VersionFrom=0.32.0385
+VersionTo=0.32.0392
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0385-0.32.0392.zip
+
+[Patch_121]
+VersionFrom=0.32.0392
+VersionTo=0.32.0393
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0392-0.32.0393.zip
+
+[Patch_122]
+VersionFrom=0.32.0393
+VersionTo=0.32.0502
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0393-0.32.0502.zip
+
+[Patch_123]
+VersionFrom=0.32.0502
+VersionTo=0.32.0580
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0502-0.32.0580.xzip
+
+[Patch_124]
+VersionFrom=0.32.0580
+VersionTo=0.32.0600
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0580-0.32.0600.xzip
+
+[Patch_125]
+VersionFrom=0.32.0600
+VersionTo=0.32.0620
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0600-0.32.0620.xzip
+
+[Patch_126]
+VersionFrom=0.32.0620
+VersionTo=0.32.0631
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0620-0.32.0631.xzip
+
+[Patch_127]
+VersionFrom=0.32.0631
+VersionTo=0.32.0661
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0631-0.32.0661.xzip
+
+[Patch_128]
+VersionFrom=0.32.0661
+VersionTo=0.32.0663
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0661-0.32.0663.xzip
+
+[Patch_129]
+VersionFrom=0.32.0663
+VersionTo=0.33.0592
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.32.0663-0.33.0592.xzip
+
+[Patch_130]
+VersionFrom=0.33.0580
+VersionTo=0.33.0592
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0580-0.33.0592.xzip
+
+[Patch_131]
+VersionFrom=0.33.0592
+VersionTo=0.33.0620
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0592-0.33.0620.xzip
+
+[Patch_132]
+VersionFrom=0.33.0620
+VersionTo=0.33.0670
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0620-0.33.0670.xzip
+
+[Patch_133]
+VersionFrom=0.33.0670
+VersionTo=0.33.0680
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0670-0.33.0680.xzip
+
+[Patch_134]
+VersionFrom=0.33.0680
+VersionTo=0.33.0710
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0680-0.33.0710.xzip
+
+[Patch_135]
+VersionFrom=0.33.0710
+VersionTo=0.33.0750
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0710-0.33.0750.xzip
+
+[Patch_136]
+VersionFrom=0.33.0750
+VersionTo=0.33.0810
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0750-0.33.0810.xzip
+
+[Patch_137]
+VersionFrom=0.33.0810
+VersionTo=0.33.0833
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0810-0.33.0833.xzip
+
+[Patch_138]
+VersionFrom=0.33.0833
+VersionTo=0.33.0838
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0833-0.33.0838.xzip
+
+[Patch_139]
+VersionFrom=0.33.0838
+VersionTo=0.33.0839
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0838-0.33.0839.xzip
+
+[Patch_140]
+VersionFrom=0.33.0839
+VersionTo=0.33.0892
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0839-0.33.0892.xzip
+
+[Patch_141]
+VersionFrom=0.33.0892
+VersionTo=0.33.0893
+URL_1=≤‚ ‘µÿ÷∑1;http://update.tl.sohu.com/tlbb/tlbb-0.33.0892-0.33.0893.xzip
